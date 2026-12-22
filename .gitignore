@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Submission zip and the original download
+*.zip
+
+docs/
+
+# Jupyter backups and checkpoints
+*.ipynb.bak*
+.ipynb_checkpoints/
+
+# Local working files
+CLAUDE.md
+PLAN.md
